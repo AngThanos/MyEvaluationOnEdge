@@ -1,0 +1,9 @@
+{
+  "model": "Swin-Ti",
+  "source": "swin_s3_tiny_224",
+  "onnx": "onnx/group_medium/swin_ti/swin_ti.onnx",
+  "tflite_files": [
+    "tflite/group_medium/swin_ti/swin_ti_float32.tflite",
+    "tflite/group_medium/swin_ti/swin_ti_float16.tflite"
+  ]
+}

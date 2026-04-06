@@ -1,0 +1,9 @@
+{
+  "model": "Mixer-B32",
+  "source": "mixer_b32_224",
+  "onnx": "onnx/group_medium/mixer_b32/mixer_b32.onnx",
+  "tflite_files": [
+    "tflite/group_medium/mixer_b32/mixer_b32_float16.tflite",
+    "tflite/group_medium/mixer_b32/mixer_b32_float32.tflite"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model": "GhostNet-100",
+  "source": "ghostnet_100",
+  "onnx": "onnx/group_small/ghostnet_100/ghostnet_100.onnx",
+  "tflite_files": [
+    "tflite/group_small/ghostnet_100/ghostnet_100_float32.tflite",
+    "tflite/group_small/ghostnet_100/ghostnet_100_float16.tflite"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model": "ResNeXt50-32x4d",
+  "source": "resnext50_32x4d",
+  "onnx": "onnx/group_medium/resnext50_32x4d/resnext50_32x4d.onnx",
+  "tflite_files": [
+    "tflite/group_medium/resnext50_32x4d/resnext50_32x4d_float32.tflite",
+    "tflite/group_medium/resnext50_32x4d/resnext50_32x4d_float16.tflite"
+  ]
+}

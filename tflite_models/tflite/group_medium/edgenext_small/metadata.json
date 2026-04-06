@@ -1,0 +1,9 @@
+{
+  "model": "edgenext_small",
+  "source": "edgenext_small",
+  "onnx": "onnx/group_medium/edgenext_small/edgenext_small.onnx",
+  "tflite_files": [
+    "tflite/group_medium/edgenext_small/edgenext_small_float32.tflite",
+    "tflite/group_medium/edgenext_small/edgenext_small_float16.tflite"
+  ]
+}

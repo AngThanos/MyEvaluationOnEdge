@@ -1,0 +1,9 @@
+{
+  "model": "sepvit_lite",
+  "source": "local",
+  "onnx": "onnx/group_small/sepvit_lite/sepvit_lite.onnx",
+  "tflite_files": [
+    "tflite/group_small/sepvit_lite/sepvit_lite_float32.tflite",
+    "tflite/group_small/sepvit_lite/sepvit_lite_float16.tflite"
+  ]
+}

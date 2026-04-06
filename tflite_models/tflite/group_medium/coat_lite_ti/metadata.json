@@ -1,0 +1,9 @@
+{
+  "model": "CoaT-Lite-Ti",
+  "source": "coat_lite_tiny",
+  "onnx": "onnx/group_medium/coat_lite_ti/coat_lite_ti.onnx",
+  "tflite_files": [
+    "tflite/group_medium/coat_lite_ti/coat_lite_ti_float16.tflite",
+    "tflite/group_medium/coat_lite_ti/coat_lite_ti_float32.tflite"
+  ]
+}

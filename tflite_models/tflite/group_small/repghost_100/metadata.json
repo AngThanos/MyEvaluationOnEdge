@@ -1,0 +1,9 @@
+{
+  "model": "RepGhost-100",
+  "source": "repghostnet_100",
+  "onnx": "onnx/group_small/repghost_100/repghost_100.onnx",
+  "tflite_files": [
+    "tflite/group_small/repghost_100/repghost_100_float16.tflite",
+    "tflite/group_small/repghost_100/repghost_100_float32.tflite"
+  ]
+}

@@ -1,0 +1,5 @@
+*CCMT_fold* filter=lfs diff=lfs merge=lfs -text
+MobileFormer-96M* filter=lfs diff=lfs merge=lfs -text
+SepViT-Lite* filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.tflite filter=lfs diff=lfs merge=lfs -text

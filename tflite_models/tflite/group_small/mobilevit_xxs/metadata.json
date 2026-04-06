@@ -1,0 +1,9 @@
+{
+  "model": "MobileViT-XXS",
+  "source": "mobilevit_xxs",
+  "onnx": "onnx/group_small/mobilevit_xxs/mobilevit_xxs.onnx",
+  "tflite_files": [
+    "tflite/group_small/mobilevit_xxs/mobilevit_xxs_float32.tflite",
+    "tflite/group_small/mobilevit_xxs/mobilevit_xxs_float16.tflite"
+  ]
+}

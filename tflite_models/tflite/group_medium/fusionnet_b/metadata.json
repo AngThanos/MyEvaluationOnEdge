@@ -1,0 +1,9 @@
+{
+  "model": "FusionNet-B",
+  "source": "local",
+  "onnx": "onnx/group_medium/fusionnet_b/fusionnet_b.onnx",
+  "tflite_files": [
+    "tflite/group_medium/fusionnet_b/fusionnet_b_float16.tflite",
+    "tflite/group_medium/fusionnet_b/fusionnet_b_float32.tflite"
+  ]
+}

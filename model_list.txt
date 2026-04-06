@@ -1,0 +1,18 @@
+Group small: 
+mobileformer_96m
+GhostNet-100
+RepGhost-100
+MobileViT-XXS
+edgenext_x_small
+sepvit_lite
+FusionNet-Ti
+Group medium:   
+SwiftFormer-S
+edgenext_small
+CoaT-Lite-Ti
+MobileViT-S
+Mixer-B32
+ResNeXt50-32x4d
+gMLP-S
+Swin-Ti
+FusionNet-B

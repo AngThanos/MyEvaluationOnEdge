@@ -1,0 +1,9 @@
+{
+  "model": "gMLP-S",
+  "source": "gmlp_s16_224",
+  "onnx": "onnx/group_medium/gmlp_s/gmlp_s.onnx",
+  "tflite_files": [
+    "tflite/group_medium/gmlp_s/gmlp_s_float16.tflite",
+    "tflite/group_medium/gmlp_s/gmlp_s_float32.tflite"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model": "mobileformer_96m",
+  "source": "local",
+  "onnx": "onnx/group_small/mobileformer_96m/mobileformer_96m.onnx",
+  "tflite_files": [
+    "tflite/group_small/mobileformer_96m/mobileformer_96m_float16.tflite",
+    "tflite/group_small/mobileformer_96m/mobileformer_96m_float32.tflite"
+  ]
+}

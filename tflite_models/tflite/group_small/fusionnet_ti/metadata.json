@@ -1,0 +1,9 @@
+{
+  "model": "FusionNet-Ti",
+  "source": "local",
+  "onnx": "onnx/group_small/fusionnet_ti/fusionnet_ti.onnx",
+  "tflite_files": [
+    "tflite/group_small/fusionnet_ti/fusionnet_ti_float16.tflite",
+    "tflite/group_small/fusionnet_ti/fusionnet_ti_float32.tflite"
+  ]
+}

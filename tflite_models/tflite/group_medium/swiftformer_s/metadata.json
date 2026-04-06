@@ -1,0 +1,9 @@
+{
+  "model": "SwiftFormer-S",
+  "source": "swiftformer_s",
+  "onnx": "onnx/group_medium/swiftformer_s/swiftformer_s.onnx",
+  "tflite_files": [
+    "tflite/group_medium/swiftformer_s/swiftformer_s_float16.tflite",
+    "tflite/group_medium/swiftformer_s/swiftformer_s_float32.tflite"
+  ]
+}
